@@ -1,0 +1,14 @@
+### VS Code ###
+.vscode/
+
+### Java ###
+*.class
+*.log
+
+### Maven ###
+target/
+
+### OS ###
+.DS_Store
+Thumbs.db
+HELP.md
